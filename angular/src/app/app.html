@@ -1,0 +1,20 @@
+<div class="wrap">
+  <app-header current="angular" />
+  <main>
+    <app-search-form [(query)]="query" (submitted)="search()" />
+    <app-slot-filters
+      [value]="slot()"
+      [stations]="names()"
+      (valueChange)="showSlot($event)"
+      (recent)="showRecent()"
+    />
+    <app-plays-table
+      [caption]="caption()"
+      [stations]="names()"
+      [loading]="plays.isLoading()"
+      [error]="plays.error()?.message ?? null"
+      [plays]="plays.hasValue() ? plays.value() : []"
+    />
+  </main>
+  <footer>wersja Angular · dane z mikroserwisu Radiofaza w Go · <a href="/">oryginalna strona</a></footer>
+</div>

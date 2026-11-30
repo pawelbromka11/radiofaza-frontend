@@ -1,0 +1,11 @@
+{
+  "name": "radiofaza-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "setup": "npm --prefix react install && npm --prefix vue install && npm --prefix next install && npm --prefix angular install",
+    "test": "npm --prefix react test && npm --prefix vue test && npm --prefix next test && npm --prefix angular test",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs"
+  }
+}

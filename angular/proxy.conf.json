@@ -1,0 +1,3 @@
+{
+  "/api.php": { "target": "https://radiofaza.pl", "secure": true, "changeOrigin": true }
+}
