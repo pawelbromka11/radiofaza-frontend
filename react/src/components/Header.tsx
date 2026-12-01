@@ -5,7 +5,9 @@ export function Header({ current }: { current: DemoId }) {
     <header className="top">
       <div className="brand">
         <h1>
-          Radiofaza<span>.</span>
+          <a href="/">
+            Radiofaza<span>.</span>
+          </a>
         </h1>
         <p>co było grane w radiu</p>
       </div>

@@ -7,7 +7,7 @@ import { DEMOS, type DemoId } from '../../../shared/radio';
   template: `
     <header class="top">
       <div class="brand">
-        <h1>Radiofaza<span>.</span></h1>
+        <h1><a href="/">Radiofaza<span>.</span></a></h1>
         <p>co było grane w radiu</p>
       </div>
       <nav class="demos" aria-label="Wersje tej strony">

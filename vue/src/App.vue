@@ -76,6 +76,5 @@ function showRecent() {
         :plays="result.plays"
       />
     </main>
-    <footer>wersja Vue · dane z mikroserwisu Radiofaza w Go · <a href="/">oryginalna strona</a></footer>
   </div>
 </template>

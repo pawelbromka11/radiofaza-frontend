@@ -21,3 +21,7 @@
 - Date input was taller than the selects next to it.
 
 **Verified:** 19 unit tests; all four builds clicked through in a browser against live data (search, filter, back, reset, shared link, mobile width, light and dark) with no console errors.
+
+## 2026-12-01
+
+Removed the footer from all four apps; the title now links to the main page. Tests and builds pass.
