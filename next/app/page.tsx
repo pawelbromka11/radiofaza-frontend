@@ -11,9 +11,6 @@ export default function Page() {
       <Suspense fallback={<p className="message">Ładowanie…</p>}>
         <Explorer />
       </Suspense>
-      <footer>
-        wersja Next.js · dane z mikroserwisu Radiofaza w Go · <a href="/">oryginalna strona</a>
-      </footer>
     </div>
   );
 }

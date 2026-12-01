@@ -62,9 +62,6 @@ export function App({ api = defaultApi }: { api?: RadioApi }) {
         <SlotFilters slot={slot} stations={names} onChange={showSlot} onReset={showRecent} />
         <Results caption={viewCaption(view, names)} stations={names} {...result} />
       </main>
-      <footer>
-        wersja React · dane z mikroserwisu Radiofaza w Go · <a href="/">oryginalna strona</a>
-      </footer>
     </div>
   );
 }
